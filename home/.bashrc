@@ -29,10 +29,6 @@ export GOPROXY=https://goproxy.io,direct
 export GOSUMDB=sum.golang.google.cn
 export PATH=$PATH:$HOME/go/bin
 
-# ASUS Arch Guide
-# https://asus-linux.org/guides/arch-guide/
-alias swilau='switcherooctl launch'
-
 # Valgrind
 alias memcheck='valgrind --tool=memcheck --leak-check=full --show-reachable=yes'
 

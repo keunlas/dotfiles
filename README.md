@@ -35,14 +35,14 @@ chmod +x install.sh
 `install.sh` 将 `home/` 目录下的文件通过符号链接映射到 `$HOME`：
 
 ```
-~/dotfiles/home/.bashrc      →  ~/.bashrc
-~/dotfiles/home/.vimrc       →  ~/.vimrc
-~/dotfiles/home/.gitconfig   →  ~/.gitconfig
+path/to/dotfiles/home/.bashrc      →  ~/.bashrc
+path/to/dotfiles/home/.vimrc       →  ~/.vimrc
+path/to/dotfiles/home/.gitconfig   →  ~/.gitconfig
 
-~/dotfiles/home/.config/kitty/     →  ~/.config/kitty/
-~/dotfiles/home/.config/fastfetch/ →  ~/.config/fastfetch/
-~/dotfiles/home/.config/pip/       →  ~/.config/pip/
-~/dotfiles/home/.config/my-bash/   →  ~/.config/my-bash/
+path/to/dotfiles/home/.config/kitty/     →  ~/.config/kitty/
+path/to/dotfiles/home/.config/fastfetch/ →  ~/.config/fastfetch/
+path/to/dotfiles/home/.config/pip/       →  ~/.config/pip/
+path/to/dotfiles/home/.config/my-bash/   →  ~/.config/my-bash/
 ```
 
 修改仓库中的文件即刻生效，无需重新运行安装脚本。
