@@ -22,7 +22,7 @@ alias la='ls -a'
 alias gitblog='git log --graph --pretty=oneline --abbrev-commit'
 
 # CMake
-export CMAKE_GENERATOR=Ninja
+export CMAKE_PREFIX_PATH=$CMAKE_PREFIX_PATH:$HOME/.local
 
 # Go
 export GOPROXY=https://goproxy.io,direct
